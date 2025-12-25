@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>Suati's Hub</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- PWA / MANIFEST -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- iOS PWA SUPPORT -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Suati's Hub">
+
+  <!-- ICON (iOS fallback) -->
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <!-- VIEWPORT -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+</head>
+
+<body class="christmas">
+
+  <!-- ❄️ Snow -->
+  <div id="snow"></div>
+
+  <!-- 🎄 Decorations -->
+  <div class="decor brad">🎄</div>
+  <div class="decor glob">🎁</div>
+
+  <!-- 📸 Instagram (stânga – mijloc) -->
+  <div class="instagram" onclick="openIG()">
+    <svg viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17" cy="7" r="1.2"/>
+    </svg>
+    <span>@af1_swety</span>
+  </div>
+
+  <!-- 🏠 MENU -->
+  <div id="menu" class="screen active">
+    <h1>Suati's Hub</h1>
+    <p class="by">by suati</p>
+
+    <label class="toggle">
+      Christmas Mode
+      <input type="checkbox" id="christmasToggle" checked>
+    </label>
+
+    <button onclick="startReflex()">Reflex Game</button>
+    <button onclick="startMath()">Math Game</button>
+  </div>
+
+  <!-- 🎯 REFLEX GAME -->
+  <div id="reflex" class="screen">
+    <h2>Reflex Game</h2>
+
+    <div class="hud">
+      <span id="reflexScore">Score: 0/15</span>
+      <span id="reflexTime">Time: 15</span>
+    </div>
+
+    <div id="playArea"></div>
+
+    <button class="back" onclick="backMenu()">Back to Menu</button>
+  </div>
+
+  <!-- ➗ MATH GAME -->
+  <div id="math" class="screen">
+    <h2>Math Game</h2>
+
+    <div id="question"></div>
+    <input id="answer" type="number" placeholder="Răspuns">
+    <button onclick="submitAnswer()">OK</button>
+
+    <button class="back" onclick="backMenu()">Back to Menu</button>
+  </div>
+
+  <!-- 🎬 END SCREEN -->
+  <div id="end" class="screen">
+    <h1 id="endText"></h1>
+    <button onclick="retry()">RETRY</button>
+    <button onclick="backMenu()">MAIN MENU</button>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>

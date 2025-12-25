@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  color: white;
+  transition: background 0.4s;
+}
+
+/* THEMES */
+body.normal {
+  background: #111;
+}
+
+body.christmas {
+  background: radial-gradient(circle at top, #0b2e13, #020);
+}
+
+/* SCREENS */
+.screen {
+  display: none;
+  height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.screen.active {
+  display: flex;
+}
+
+/* MENU */
+button {
+  padding: 16px 45px;
+  font-size: 20px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.by {
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
+
+.toggle {
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+/* INSTAGRAM */
+.instagram {
+  position: fixed;
+  left: 25px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  text-align: center;
+}
+
+.instagram svg {
+  width: 60px;
+  height: 60px;
+  fill: none;
+  stroke: white;
+  stroke-width: 2;
+}
+
+.instagram span {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+/* DECOR */
+.decor {
+  position: fixed;
+  font-size: 90px;
+  opacity: 0.9;
+}
+
+.brad {
+  bottom: 20px;
+  left: 20px;
+}
+
+.glob {
+  bottom: 20px;
+  right: 20px;
+}
+
+/* REFLEX */
+.hud {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 10px;
+}
+
+#playArea {
+  width: 420px;
+  height: 420px;
+  border: 3px solid white;
+  position: relative;
+}
+
+.ball {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: red;
+  position: absolute;
+  cursor: pointer;
+}
+
+/* MATH */
+#question {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+#answer {
+  font-size: 26px;
+  padding: 10px;
+  width: 220px;
+  text-align: center;
+}
+
+.back {
+  margin-top: 20px;
+}
